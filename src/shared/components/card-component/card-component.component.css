@@ -1,0 +1,21 @@
+.card-container {
+  background-color: white;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  width: auto;
+  padding: 16px;
+  width: 250px;
+  height: 250px;
+}
+
+.button {
+  background-color: purple;
+  color: white;
+  padding: 12px;
+  border: 1px solid purple;
+  border-radius: 8px;
+}
